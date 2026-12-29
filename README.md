@@ -9,20 +9,20 @@
 
 ## Overview
 
-This is a simulated, multi-customer MSP operations platform designed to demonstrate how infrastructure automation, standardized diagnostics, controlled remediation, and incident management can improve NOC/infrastructure workflows.
+This is a simulated, multi-customer MSP operations platform designed to demonstrate how infrastructure automation, standardized diagnostics, controlled remediation, and ticket management can improve NOC/infrastructure workflows.
 
-The project explores ways to reduce repetitive troubleshooting, improve incident response, and complement existing MSP tools such as ConnectWise RMM and Auvik.
+The project explores ways to reduce repetitive troubleshooting, improve ticket response, and complement existing MSP tools such as ConnectWise RMM and Auvik.
 
 ## Professional Background
 
 This project is inspired by my experience working as a NOC Technician at a Managed Service Provider (MSP).
 
-I work with customer networks, Windows infrastructure, and endpoint environments across a large client base supporting hundreds of customers and thousands of endpoints. My experience with infrastructure troubleshooting, monitoring alerts, and high-priority incidents motivates this project.
+I work with customer networks, Windows infrastructure, and endpoint environments across a large client base supporting hundreds of customers and thousands of endpoints. My experience with infrastructure troubleshooting, monitoring alerts, and high-priority tickets motivates this project.
 
 ## Core Features
 
-- Automated event processing and incident classification
-- Incident prioritization and management
+- Automated event processing and ticket classification
+- Ticket prioritization and management
 - Windows and network infrastructure diagnostics
 - Controlled PowerShell remediation
 - Remediation verification and audit logging
@@ -33,7 +33,7 @@ I work with customer networks, Windows infrastructure, and endpoint environments
 
 The initial environment includes six fictional MSP customers:
 
-| Customer | Primary Incident | Priority |
+| Customer | Primary Ticket | Priority |
 |---|---|:---:|
 | Northstar Accounting | File service failure | P1 |
 | Meridian Retail | Network connectivity outage | P1 |
@@ -55,6 +55,6 @@ The initial environment includes six fictional MSP customers:
 
 ## Safety & Scope
 
-All customers, devices, incidents, and infrastructure events are fictional.
+All customers, devices, tickets, and infrastructure events are fictional.
 
 The project operates locally and does not connect to employer production systems or use real customer data. Remediation will initially operate in simulation mode, with controlled execution limited to explicitly authorized lab systems.

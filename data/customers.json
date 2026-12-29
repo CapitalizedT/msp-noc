@@ -1,0 +1,44 @@
+[
+  {
+    "customer_id": "C001",
+    "name": "Northstar Accounting",
+    "industry": "Accounting",
+    "location": "Houston, TX",
+    "status": "Active"
+  },
+  {
+    "customer_id": "C002",
+    "name": "Meridian Retail",
+    "industry": "Retail",
+    "location": "Lafayette, LA",
+    "status": "Active"
+  },
+  {
+    "customer_id": "C003",
+    "name": "Summit Legal Group",
+    "industry": "Legal",
+    "location": "Sacramento, CA",
+    "status": "Active"
+  },
+  {
+    "customer_id": "C004",
+    "name": "Westbridge Manufacturing",
+    "industry": "Manufacturing",
+    "location": "San Antonio, TX",
+    "status": "Active"
+  },
+  {
+    "customer_id": "C005",
+    "name": "Clearview Insurance",
+    "industry": "Insurance",
+    "location": "Atlanta, GA",
+    "status": "Active"
+  },
+  {
+    "customer_id": "C006",
+    "name": "Oakridge Consulting",
+    "industry": "Consulting",
+    "location": "Tampa Bay, FL",
+    "status": "Active"
+  }
+]
