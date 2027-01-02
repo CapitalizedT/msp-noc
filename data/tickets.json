@@ -1,56 +1,56 @@
 [
-  {
-    "ticket_id": "INC001",
-    "customer_id": "C001",
-    "title": "Windows Server File Service Failure",
-    "category": "Windows Server",
-    "description": "File service is unavailable to users.",
-    "priority": "P1",
-    "status": "Open"
-  },
-  {
-    "ticket_id": "INC002",
-    "customer_id": "C002",
-    "title": "Branch Network Connectivity Outage",
-    "category": "Network",
-    "description": "Branch office is experiencing a network connectivity outage.",
-    "priority": "P1",
-    "status": "Open"
-  },
-  {
-    "ticket_id": "INC003",
-    "customer_id": "C003",
-    "title": "Endpoint DNS Resolution Failure",
-    "category": "Windows Endpoint",
-    "description": "Endpoint cannot resolve internal hostnames.",
-    "priority": "P2",
-    "status": "Open"
-  },
-  {
-    "ticket_id": "INC004",
-    "customer_id": "C004",
-    "title": "Network Latency and Packet Loss",
-    "category": "Network",
-    "description": "Intermittent latency and packet loss affecting connectivity.",
-    "priority": "P2",
-    "status": "Open"
-  },
-  {
-    "ticket_id": "INC005",
-    "customer_id": "C005",
-    "title": "Windows Server High Disk Utilization",
-    "category": "Windows Server",
-    "description": "Server storage utilization has exceeded the expected threshold.",
-    "priority": "P3",
-    "status": "Open"
-  },
-  {
-    "ticket_id": "INC006",
-    "customer_id": "C006",
-    "title": "Print Spooler Service Stopped",
-    "category": "Windows Endpoint",
-    "description": "Print Spooler service is not running.",
-    "priority": "P3",
-    "status": "Open"
-  }
+    {
+        "ticket_id": "INC001",
+        "customer_id": "C001",
+        "title": "Windows Server File Service Failure",
+        "category": "Windows Server",
+        "description": "File service is unavailable to users.",
+        "priority": "P1",
+        "status": "Open"
+    },
+    {
+        "ticket_id": "INC002",
+        "customer_id": "C002",
+        "title": "Branch Network Connectivity Outage",
+        "category": "Network",
+        "description": "Branch office is experiencing a network connectivity outage.",
+        "priority": "P1",
+        "status": "Resolved"
+    },
+    {
+        "ticket_id": "INC003",
+        "customer_id": "C003",
+        "title": "Endpoint DNS Resolution Failure",
+        "category": "Windows Endpoint",
+        "description": "Endpoint cannot resolve internal hostnames.",
+        "priority": "P2",
+        "status": "Open"
+    },
+    {
+        "ticket_id": "INC004",
+        "customer_id": "C004",
+        "title": "Network Latency and Packet Loss",
+        "category": "Network",
+        "description": "Intermittent latency and packet loss affecting connectivity.",
+        "priority": "P2",
+        "status": "In Progress"
+    },
+    {
+        "ticket_id": "INC005",
+        "customer_id": "C005",
+        "title": "Windows Server High Disk Utilization",
+        "category": "Windows Server",
+        "description": "Server storage utilization has exceeded the expected threshold.",
+        "priority": "P3",
+        "status": "Resolved"
+    },
+    {
+        "ticket_id": "INC006",
+        "customer_id": "C006",
+        "title": "Print Spooler Service Stopped",
+        "category": "Windows Endpoint",
+        "description": "Print Spooler service is not running.",
+        "priority": "P3",
+        "status": "Resolved"
+    }
 ]
